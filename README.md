@@ -2,9 +2,9 @@
 
 <img src="assets/logo-k.png" alt="Kronnos Solutions" width="128" />
 
-# Cronnos
+# Kronnos
 
-**Programador Fullstack · Desenvolvedor FiveM/vRP**
+**Programador Fullstack · FiveM (vRP/VRPEX e Creative) · Scripts**
 
 Do banco de dados à interface: sistemas completos com foco em performance, segurança e experiência do jogador.
 
@@ -17,7 +17,8 @@ Do banco de dados à interface: sistemas completos com foco em performance, segu
 
 ## Sobre mim
 
-- Desenvolvo bases **FiveM** completas em **vRP/VRPEX**, com forte uso de **Lua** e **NUI**.
+- Desenvolvo **bases FiveM** completas — **vRP/VRPEX** (roleplay) e **Creative** — com forte uso de **Lua** e **NUI**.
+- Crio **scripts sob medida**: HUD, inventário, empregos, polícia, administração, economia, veículos, garagens e integrações.
 - Atuo em **front-end, back-end e banco de dados** — do layout ao deploy.
 - Trabalho com **segurança**: auditoria de recursos, remoção de backdoors e proteção de credenciais.
 - Prefiro código limpo, documentação clara e entrega previsível.
@@ -41,6 +42,18 @@ Do banco de dados à interface: sistemas completos com foco em performance, segu
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![FiveM](https://img.shields.io/badge/FiveM-F40552?style=for-the-badge&logo=fivem&logoColor=white)
 
+**Bases & Modos**
+
+![vRP](https://img.shields.io/badge/vRP%20%2F%20VRPEX-Roleplay-2ea44f?style=for-the-badge)
+![Creative](https://img.shields.io/badge/Creative-Build%20%26%20Sandbox-8957e5?style=for-the-badge)
+
+## O que eu faço
+
+- **Bases completas**: estrutura, configuração, banco de dados e recursos integrados.
+- **Scripts**: sistemas próprios em Lua, painéis NUI e automações de servidor.
+- **Interfaces**: HUDs, menus, inventários e sites responsivos.
+- **Manutenção**: correções, otimização, auditoria de segurança e migração de versão.
+
 ## Projetos em destaque
 
 ### KronnosCore
@@ -56,6 +69,6 @@ Base FiveM **vRP/VRPEX** em português brasileiro: framework, HUD, inventário, 
 
 <div align="center">
 
-<sub>Kronnos Solutions · FiveM · vRP/VRPEX · Lua · NUI</sub>
+<sub>Kronnos Solutions · FiveM · vRP/VRPEX · Creative · Scripts · Lua · NUI</sub>
 
 </div>
