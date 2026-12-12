@@ -8,7 +8,7 @@
 
 Do banco de dados à interface: sistemas completos com foco em performance, segurança e experiência do jogador.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kronnos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MamuteRP)
+[![GitHub](https://img.shields.io/badge/GitHub-Kronnos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KronnosRP)
 [![Discord](https://img.shields.io/badge/Discord-Kronnos%20Solutions-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rDCXcctEjV)
 
 </div>
@@ -72,12 +72,12 @@ Do banco de dados à interface: sistemas completos com foco em performance, segu
 
 Base FiveM **vRP/VRPEX** em português brasileiro: framework, HUD, inventário, empregos, polícia, smartphone NUI, painel administrativo e KronnosGuard.
 
-[Repositório](https://github.com/MamuteRP/KronnosCore) · [Pacote completo](https://drive.google.com/file/d/1k8QAi_tgYtXJ836i1VwRzvZ0YksFToj9/view?usp=sharing)
+[Repositório](https://github.com/KronnosRP/KronnosCore) · [Pacote completo](https://drive.google.com/file/d/1k8QAi_tgYtXJ836i1VwRzvZ0YksFToj9/view?usp=sharing)
 
 ## Contato
 
 - **Discord:** [Kronnos Solutions](https://discord.gg/rDCXcctEjV)
-- **GitHub:** [Kronnos](https://github.com/MamuteRP)
+- **GitHub:** [Kronnos](https://github.com/KronnosRP)
 
 <div align="center">
 
