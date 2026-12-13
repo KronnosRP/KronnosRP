@@ -9,7 +9,7 @@
 Do banco de dados à interface: sistemas completos com foco em performance, segurança e experiência do jogador.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kronnos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KronnosRP)
-[![Discord](https://img.shields.io/badge/Discord-Kronnos%20Solutions-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/rDCXcctEjV)
+[![Discord](https://img.shields.io/badge/Discord-Kronnos%20Solutions-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/TfpvMZat87)
 
 </div>
 
@@ -76,7 +76,7 @@ Base FiveM **vRP/VRPEX** em português brasileiro: framework, HUD, inventário, 
 
 ## Contato
 
-- **Discord:** [Kronnos Solutions](https://discord.gg/rDCXcctEjV)
+- **Discord:** [Kronnos Solutions](https://discord.gg/TfpvMZat87)
 - **GitHub:** [Kronnos](https://github.com/KronnosRP)
 
 <div align="center">
